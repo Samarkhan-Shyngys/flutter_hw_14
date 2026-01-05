@@ -1,4 +1,4 @@
 # homework_14
 
 
-![Главный экран](images/screen1.png)
+![Главный экран](/images/hw14.png)
